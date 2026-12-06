@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-05",
-  "generated_at": "2026-12-05T16:04:45.836130+00:00",
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T16:06:45.674463+00:00",
   "article_count": 12,
   "briefings": {
     "industry": "",
@@ -8,6 +8,30 @@
     "overall": ""
   },
   "articles": [
+    {
+      "source": "TechCrunch AI",
+      "category": "industry",
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities \u2018aren\u2019t an immediate threat\u2019",
+      "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "raw_summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+      "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies."
+    },
+    {
+      "source": "TechCrunch AI",
+      "category": "industry",
+      "title": "YouTube says it\u2019s cutting off \u2018fully AI\u2019 tracks from subscription payouts",
+      "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "raw_summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+      "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music."
+    },
+    {
+      "source": "TechCrunch AI",
+      "category": "industry",
+      "title": "Jensen Huang does not recall",
+      "link": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+      "raw_summary": "Nvidia CEO Jensen Huang said, \u201cI do not recall\u201d 138 times and \u201cI don\u2019t know\u201d 122 times during his closed door congressional testimony.",
+      "summary": "Nvidia CEO Jensen Huang said, \u201cI do not recall\u201d 138 times and \u201cI don\u2019t know\u201d 122 times during his closed door congressional testimony."
+    },
     {
       "source": "TechCrunch AI",
       "category": "industry",
@@ -31,30 +55,6 @@
       "link": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
       "raw_summary": "You want chips? TSMC is going to pour another $100 billion into its  new Arizona chip factory.",
       "summary": "You want chips? TSMC is going to pour another $100 billion into its  new Arizona chip factory."
-    },
-    {
-      "source": "TechCrunch AI",
-      "category": "industry",
-      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-      "link": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
-      "raw_summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
-      "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints."
-    },
-    {
-      "source": "TechCrunch AI",
-      "category": "industry",
-      "title": "Jensen Huang\u2019s testimony has made Nvidia\u2019s mess a lot bigger",
-      "link": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
-      "raw_summary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
-      "summary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect."
-    },
-    {
-      "source": "TechCrunch AI",
-      "category": "industry",
-      "title": "The biggest obstacle to runaway AI is paying for compute",
-      "link": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
-      "raw_summary": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
-      "summary": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive."
     },
     {
       "source": "MIT Tech Review",

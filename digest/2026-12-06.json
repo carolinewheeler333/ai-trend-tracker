@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T16:06:45.674463+00:00",
+  "article_count": 12,
+  "briefings": {
+    "industry": "",
+    "research": "",
+    "overall": ""
+  },
+  "articles": [
+    {
+      "source": "TechCrunch AI",
+      "category": "industry",
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities \u2018aren\u2019t an immediate threat\u2019",
+      "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "raw_summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+      "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies."
+    },
+    {
+      "source": "TechCrunch AI",
+      "category": "industry",
+      "title": "YouTube says it\u2019s cutting off \u2018fully AI\u2019 tracks from subscription payouts",
+      "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "raw_summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+      "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music."
+    },
+    {
+      "source": "TechCrunch AI",
+      "category": "industry",
+      "title": "Jensen Huang does not recall",
+      "link": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+      "raw_summary": "Nvidia CEO Jensen Huang said, \u201cI do not recall\u201d 138 times and \u201cI don\u2019t know\u201d 122 times during his closed door congressional testimony.",
+      "summary": "Nvidia CEO Jensen Huang said, \u201cI do not recall\u201d 138 times and \u201cI don\u2019t know\u201d 122 times during his closed door congressional testimony."
+    },
+    {
+      "source": "TechCrunch AI",
+      "category": "industry",
+      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "link": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+      "raw_summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+      "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\""
+    },
+    {
+      "source": "TechCrunch AI",
+      "category": "industry",
+      "title": "OpenAI\u2019s annualized revenue reportedly hovers at $50B",
+      "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "raw_summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+      "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving."
+    },
+    {
+      "source": "TechCrunch AI",
+      "category": "industry",
+      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+      "link": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+      "raw_summary": "You want chips? TSMC is going to pour another $100 billion into its  new Arizona chip factory.",
+      "summary": "You want chips? TSMC is going to pour another $100 billion into its  new Arizona chip factory."
+    },
+    {
+      "source": "MIT Tech Review",
+      "category": "industry",
+      "title": "The Download: Air-breathing satellites and AI\u2019s drug industry takeover",
+      "link": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/",
+      "raw_summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Air-breathing engines are in a race for the lowest Earth orbits An international race is on for dominion over very low Earth orbit, the region of space closest to our planet\u2019s&#8230;",
+      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Air-breathing engines are in a race for the lowest Earth orbits An international race is on for dominion over very low Earth orbit, the region of space closest to our planet\u2019s&#8230;"
+    },
+    {
+      "source": "MIT Tech Review",
+      "category": "industry",
+      "title": "Here\u2019s how AI is hijacking the drug industry from the inside",
+      "link": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
+      "raw_summary": "In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: \u201cI am the captain now.\u201d Lately, Anthropic, the frontier AI lab that went public in history\u2019s largest stock offering, seems to be making a similar statement to the drug industry. Its CEO, Dario&#8230;",
+      "summary": "In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: \u201cI am the captain now.\u201d Lately, Anthropic, the frontier AI lab that went public in history\u2019s largest stock offering, seems to be making a similar statement to the drug industry. Its CEO, Dario&#8230;"
+    },
+    {
+      "source": "MIT Tech Review",
+      "category": "industry",
+      "title": "Air-breathing engines are in a race for the lowest Earth orbits",
+      "link": "https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/",
+      "raw_summary": "An international race is on for dominion over very low Earth orbit, the region of space closest to our planet\u2019s atmosphere. Multiple teams are working on technology that will allow satellites to remain in this orbit for an extended period, using a novel propulsion system that can scoop up Earth\u2019s wispy atmosphere and use it&#8230;",
+      "summary": "An international race is on for dominion over very low Earth orbit, the region of space closest to our planet\u2019s atmosphere. Multiple teams are working on technology that will allow satellites to remain in this orbit for an extended period, using a novel propulsion system that can scoop up Earth\u2019s wispy atmosphere and use it&#8230;"
+    },
+    {
+      "source": "MIT Tech Review",
+      "category": "industry",
+      "title": "Rethinking governance for AI at scale",
+      "link": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
+      "raw_summary": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays operational controls where users intuitively expect to find them. That kind of frictionless experience starts at the blueprint&#8230;",
+      "summary": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays operational controls where users intuitively expect to find them. That kind of frictionless experience starts at the blueprint&#8230;"
+    },
+    {
+      "source": "MIT Tech Review",
+      "category": "industry",
+      "title": "Building for two complementary modes of AI work",
+      "link": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
+      "raw_summary": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line between AI assistance and AI autonomy. Consider,&#8230;",
+      "summary": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line between AI assistance and AI autonomy. Consider,&#8230;"
+    },
+    {
+      "source": "MIT Tech Review",
+      "category": "industry",
+      "title": "The Download: A renewables power couple and encryption alarm bells",
+      "link": "https://www.technologyreview.com/2026/12/03/1150629/the-download-wind-solar-renewables-ai-encryption-fears/",
+      "raw_summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. How renewables can work together for cheaper power \u2014Casey Crownhart A partnership can be a beautiful thing, especially when each member\u2019s strengths complement the other\u2019s. I\u2019m thinking peanut butter and jelly,&#8230;",
+      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. How renewables can work together for cheaper power \u2014Casey Crownhart A partnership can be a beautiful thing, especially when each member\u2019s strengths complement the other\u2019s. I\u2019m thinking peanut butter and jelly,&#8230;"
+    }
+  ]
+}
