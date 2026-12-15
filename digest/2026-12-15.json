@@ -1,0 +1,204 @@
+{
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15T03:09:29.545376+00:00",
+  "article_count": 24,
+  "briefings": {
+    "industry": "",
+    "research": "",
+    "overall": ""
+  },
+  "articles": [
+    {
+      "source": "ArXiv AI",
+      "category": "research",
+      "title": "Auditing Semantic Fidelity in Autonomous Formalisation: Evidence from Anthropic's Lean Mechanisation of Fermat's Last Theorem",
+      "link": "https://arxiv.org/abs/2612.17398",
+      "raw_summary": "Large-scale autonomous formalisation raises an assurance question beyond proof correctness: whether intermediate formal objects represent the mathematics they are intended to capture. We present a semantic-fidelity audit of selected declarations from Anthropic's Lean formalisation of Fermat's Last Theorem. After two exploratory cases developed the protocol, we froze it and applied it prospectively to three further pilots and a fixed-seed, heuristic-stratified extension of 40 anchor declarations. The audit examines statement, assumption, definitional, bridge, and use fidelity.\n  All 45 cases in",
+      "summary": "Large-scale autonomous formalisation raises an assurance question beyond proof correctness: whether intermediate formal objects represent the mathematics they are intended to capture. We present a semantic-fidelity audit of selected declarations from Anthropic's Lean formalisation of Fermat's Last Theorem. After two exploratory cases developed the protocol, we froze it and applied it prospectively to three further pilots and a fixed-seed, heuristic-stratified extension of 40 anchor declarations. The audit examines statement, assumption, definitional, bridge, and use fidelity.\n  All 45 cases in"
+    },
+    {
+      "source": "ArXiv AI",
+      "category": "research",
+      "title": "LLMs as Automated Trading Strategy Generators",
+      "link": "https://arxiv.org/abs/2612.17405",
+      "raw_summary": "Many domains require transforming large datasets into solutions that are both executable and explainable, despite large design spaces and limited model context. Pure LLM prompting is often brittle, opaque and non-deterministic. We propose an agentic framework for synthesizing inspectable executable artifacts. The framework grounds reasoning using external context and summary statistics extracted from historical data by LLM-generated code, delegates numerical computation to code-execution tools, produces paired solution representations, a human-readable specification and corresponding machine-e",
+      "summary": "Many domains require transforming large datasets into solutions that are both executable and explainable, despite large design spaces and limited model context. Pure LLM prompting is often brittle, opaque and non-deterministic. We propose an agentic framework for synthesizing inspectable executable artifacts. The framework grounds reasoning using external context and summary statistics extracted from historical data by LLM-generated code, delegates numerical computation to code-execution tools, produces paired solution representations, a human-readable specification and corresponding machine-e"
+    },
+    {
+      "source": "ArXiv AI",
+      "category": "research",
+      "title": "Disentangling Answer Correctness and Evidence Provenance in Retrieval-Augmented Generation for Engineering Standards",
+      "link": "https://arxiv.org/abs/2612.17422",
+      "raw_summary": "Retrieval-Augmented Generation (RAG) systems are commonly evaluated by retrieval performance and answer correctness, but a correct answer does not imply that a model can reliably produce citations that software can verify. In a 2x2 controlled experiment with Qwen3-14B, we compare a base model and a domain-supervised fine-tuned (SFT) model with and without RAG. With RAG enabled, their strict answer correctness rates are 83% and 80%, respectively, while their end-to-end traceability success rates under the frozen evaluation protocol are 90% and 4%. Further analysis shows that the dominant failur",
+      "summary": "Retrieval-Augmented Generation (RAG) systems are commonly evaluated by retrieval performance and answer correctness, but a correct answer does not imply that a model can reliably produce citations that software can verify. In a 2x2 controlled experiment with Qwen3-14B, we compare a base model and a domain-supervised fine-tuned (SFT) model with and without RAG. With RAG enabled, their strict answer correctness rates are 83% and 80%, respectively, while their end-to-end traceability success rates under the frozen evaluation protocol are 90% and 4%. Further analysis shows that the dominant failur"
+    },
+    {
+      "source": "ArXiv AI",
+      "category": "research",
+      "title": "Parasitic-Free Three-Frequency Laws for Positive Relaxation Ports",
+      "link": "https://arxiv.org/abs/2612.17425",
+      "raw_summary": "Before a machine learning model can identify physical relaxation dynamics from frequency response measurements, it must separate intrinsic dissipation from boundary parasitics. Interpreting impedance spectroscopy has long required choosing between hypothesizing an equivalent circuit graph with non-convex parameter optimization, or inverting an ill-posed Fredholm integral equation for continuous relaxation spectra. Both paradigms struggle when observations are entangled with uncalibrated contact resistance, stray series inductance, and electrode blocking capacitance. We report a closed-form law",
+      "summary": "Before a machine learning model can identify physical relaxation dynamics from frequency response measurements, it must separate intrinsic dissipation from boundary parasitics. Interpreting impedance spectroscopy has long required choosing between hypothesizing an equivalent circuit graph with non-convex parameter optimization, or inverting an ill-posed Fredholm integral equation for continuous relaxation spectra. Both paradigms struggle when observations are entangled with uncalibrated contact resistance, stray series inductance, and electrode blocking capacitance. We report a closed-form law"
+    },
+    {
+      "source": "ArXiv AI",
+      "category": "research",
+      "title": "Proof-carrying hypothesis testing: certified statistical inference by AI",
+      "link": "https://arxiv.org/abs/2612.17446",
+      "raw_summary": "Progress in formalisation technology, such as Lean, has allowed advanced mathematical proofs to be confirmed mechanically by computers. As well as providing greater assurance around existing, human, mathematical proofs, an application of this technology is to validate mathematical proofs by AI. In this paper, we consider the corresponding problem of certifying statistical inference by AI. We focus on testing a parameter (or regression contrast) under the linear model. We propose a statistical protocol, proof-carrying hypothesis testing, in which an AI produces a test with a formal proof of val",
+      "summary": "Progress in formalisation technology, such as Lean, has allowed advanced mathematical proofs to be confirmed mechanically by computers. As well as providing greater assurance around existing, human, mathematical proofs, an application of this technology is to validate mathematical proofs by AI. In this paper, we consider the corresponding problem of certifying statistical inference by AI. We focus on testing a parameter (or regression contrast) under the linear model. We propose a statistical protocol, proof-carrying hypothesis testing, in which an AI produces a test with a formal proof of val"
+    },
+    {
+      "source": "ArXiv AI",
+      "category": "research",
+      "title": "Learning Reusable Partial-Order Skills from Agent Traces",
+      "link": "https://arxiv.org/abs/2612.17451",
+      "raw_summary": "Agent traces are sequential, but the procedures they record may allow alternative action orders, repetition, and repair. We introduce Reusable Partial-Order Skills (RPOS), a probabilistic model that jointly infers skill boundaries, assignments, and shared precedence constraints from action-labelled traces. The action dictionary, number of skills, are specified in advance; skill decompositions and partial orders are inferred. Each skill instance tracks the validity of action outputs, modelling repetition and repair without adding cycles to its shared graph. Semi-Markov dynamic programming sums ",
+      "summary": "Agent traces are sequential, but the procedures they record may allow alternative action orders, repetition, and repair. We introduce Reusable Partial-Order Skills (RPOS), a probabilistic model that jointly infers skill boundaries, assignments, and shared precedence constraints from action-labelled traces. The action dictionary, number of skills, are specified in advance; skill decompositions and partial orders are inferred. Each skill instance tracks the validity of action outputs, modelling repetition and repair without adding cycles to its shared graph. Semi-Markov dynamic programming sums "
+    },
+    {
+      "source": "ArXiv ML",
+      "category": "research",
+      "title": "GLSense: Continual WiFi Sensing under Activity and Domain Changes",
+      "link": "https://arxiv.org/abs/2612.17504",
+      "raw_summary": "WiFi sensing has emerged as an important sensing technology with broad applications in real-world scenarios. Practical deployments require models to adapt to intertwined activity and domain changes, which may occur simultaneously within a learning stage, without suffering from catastrophic forgetting. To address this challenge, we propose GLSense, a continual WiFi sensing framework that separates domain adaptation from activity expansion. Motivated by the inherent separability of WiFi sensing domains, GLSense assigns each domain a dedicated analytic expert consisting of a learnable projection ",
+      "summary": "WiFi sensing has emerged as an important sensing technology with broad applications in real-world scenarios. Practical deployments require models to adapt to intertwined activity and domain changes, which may occur simultaneously within a learning stage, without suffering from catastrophic forgetting. To address this challenge, we propose GLSense, a continual WiFi sensing framework that separates domain adaptation from activity expansion. Motivated by the inherent separability of WiFi sensing domains, GLSense assigns each domain a dedicated analytic expert consisting of a learnable projection "
+    },
+    {
+      "source": "ArXiv ML",
+      "category": "research",
+      "title": "Predicting Neural Network Accuracy from Early Training: Activation-Based Taylor Importance and Input Redundancy",
+      "link": "https://arxiv.org/abs/2612.17505",
+      "raw_summary": "Designing a neural network involves training many candidates to find the one that performs best, which is time-consuming and computationally expensive. We ask whether a cheap internal measurement from the first three training epochs improves prediction of final accuracy beyond early accuracy alone. The measurement we study, activation-based Taylor importance, estimates to first order how much the training loss would change if each activation of a layer were removed individually, and averages these estimates over the layer. On the independent NAS-Bench-201 benchmark, adding Taylor to the early ",
+      "summary": "Designing a neural network involves training many candidates to find the one that performs best, which is time-consuming and computationally expensive. We ask whether a cheap internal measurement from the first three training epochs improves prediction of final accuracy beyond early accuracy alone. The measurement we study, activation-based Taylor importance, estimates to first order how much the training loss would change if each activation of a layer were removed individually, and averages these estimates over the layer. On the independent NAS-Bench-201 benchmark, adding Taylor to the early "
+    },
+    {
+      "source": "ArXiv ML",
+      "category": "research",
+      "title": "Physics-Based Machine Learning: Lecture Notes",
+      "link": "https://arxiv.org/abs/2612.17513",
+      "raw_summary": "These notes accompany a graduate engineering course on physics-based machine learning. They develop physics-informed neural networks (PINNs) and neural operators from a single classical idea, the method of weighted residuals. Starting from a model boundary value problem, the notes present the subregion, collocation, Galerkin and least-squares methods as different choices of test space, and compare the linear systems they produce, the regularity they demand and the norms in which they are optimal. Replacing the fixed basis with a neural network makes the approximation nonlinear in its parameter",
+      "summary": "These notes accompany a graduate engineering course on physics-based machine learning. They develop physics-informed neural networks (PINNs) and neural operators from a single classical idea, the method of weighted residuals. Starting from a model boundary value problem, the notes present the subregion, collocation, Galerkin and least-squares methods as different choices of test space, and compare the linear systems they produce, the regularity they demand and the norms in which they are optimal. Replacing the fixed basis with a neural network makes the approximation nonlinear in its parameter"
+    },
+    {
+      "source": "ArXiv ML",
+      "category": "research",
+      "title": "Geometry-Agnostic Atom Segmentation with Blob-Net",
+      "link": "https://arxiv.org/abs/2612.17515",
+      "raw_summary": "Segmentation of atomic resolution images in transmission electron microscopy is a critical step for quantifying crystal structure and defects in materials. Deep learning models are regularly used to localize atomic columns in periodic lattices and known defect structures, but struggle to generalize to unknown structures. Here, we introduce Blob-Net, a deep learning model trained on simulated images of randomly placed atoms instead of atoms in a lattice. This training eliminates encoding crystal geometry priors into the network, resulting in a network that remains competitive on periodic lattic",
+      "summary": "Segmentation of atomic resolution images in transmission electron microscopy is a critical step for quantifying crystal structure and defects in materials. Deep learning models are regularly used to localize atomic columns in periodic lattices and known defect structures, but struggle to generalize to unknown structures. Here, we introduce Blob-Net, a deep learning model trained on simulated images of randomly placed atoms instead of atoms in a lattice. This training eliminates encoding crystal geometry priors into the network, resulting in a network that remains competitive on periodic lattic"
+    },
+    {
+      "source": "ArXiv ML",
+      "category": "research",
+      "title": "Quantum vs. Pseudo-Random Number Generation in Randomized Machine Learning Algorithms: A Controlled Empirical Study",
+      "link": "https://arxiv.org/abs/2612.17564",
+      "raw_summary": "Quantum random number generators (QRNGs) have been proposed as a source of superior randomness for a variety of applications, originally targeted at cybersecurity. Whether that promise extends to machine learning is less clear, and rigorous controlled comparisons against modern pseudo-random number generators (PRNGs) remain sparse. We present a fixed-input controlled study comparing two QRNG sources (the QCi photonic cloud API and the ANU quantum random number service) against two PRNG algorithms (PCG64 and MT19937) across three randomized ML algorithms: Randomized Singular Value Decomposition",
+      "summary": "Quantum random number generators (QRNGs) have been proposed as a source of superior randomness for a variety of applications, originally targeted at cybersecurity. Whether that promise extends to machine learning is less clear, and rigorous controlled comparisons against modern pseudo-random number generators (PRNGs) remain sparse. We present a fixed-input controlled study comparing two QRNG sources (the QCi photonic cloud API and the ANU quantum random number service) against two PRNG algorithms (PCG64 and MT19937) across three randomized ML algorithms: Randomized Singular Value Decomposition"
+    },
+    {
+      "source": "ArXiv ML",
+      "category": "research",
+      "title": "Mix Once, Learn Together: Budgeted Latent Mixing for One-Shot Federated Learning",
+      "link": "https://arxiv.org/abs/2612.17569",
+      "raw_summary": "One-shot federated learning aggregates client information in a single communication round. Compact feature summaries reduce transmission costs but may omit information useful for classification. We propose FedLatMix, a generator-free framework combining budgeted latent mixing with knowledge distillation. Clients train affine classifiers on normalized frozen-encoder features and transmit sampled feature midpoints with classifier parameters. The server generates source-client soft targets and trains a global classifier through confidence-weighted distillation, without public proxy data or synthe",
+      "summary": "One-shot federated learning aggregates client information in a single communication round. Compact feature summaries reduce transmission costs but may omit information useful for classification. We propose FedLatMix, a generator-free framework combining budgeted latent mixing with knowledge distillation. Clients train affine classifiers on normalized frozen-encoder features and transmit sampled feature midpoints with classifier parameters. The server generates source-client soft targets and trains a global classifier through confidence-weighted distillation, without public proxy data or synthe"
+    },
+    {
+      "source": "TechCrunch AI",
+      "category": "industry",
+      "title": "Oracle thumbs its nose at AI bears, says it\u2019s \u2018fully funded\u2019 through 2030 for its AI build out",
+      "link": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+      "raw_summary": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
+      "summary": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue."
+    },
+    {
+      "source": "TechCrunch AI",
+      "category": "industry",
+      "title": "Perplexity raises at $35B valuation with participation from Nvidia",
+      "link": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+      "raw_summary": "Perplexity's pivot to enterprise AI is working.",
+      "summary": "Perplexity's pivot to enterprise AI is working."
+    },
+    {
+      "source": "TechCrunch AI",
+      "category": "industry",
+      "title": "OpenAI\u2019s Skydive offers high-speed voice-controlled computer use",
+      "link": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+      "raw_summary": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
+      "summary": "Skydive allows you to control your computer by speaking to OpenAI's models directly."
+    },
+    {
+      "source": "TechCrunch AI",
+      "category": "industry",
+      "title": "Apple says Siri Recap and Live Rewind won\u2019t ship with its latest software update",
+      "link": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+      "raw_summary": "Apple says it\u2019s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.",
+      "summary": "Apple says it\u2019s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices."
+    },
+    {
+      "source": "TechCrunch AI",
+      "category": "industry",
+      "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+      "link": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+      "raw_summary": "Cooling AI chips has become one of the industry\u2019s most stubborn and expensive bottlenecks.",
+      "summary": "Cooling AI chips has become one of the industry\u2019s most stubborn and expensive bottlenecks."
+    },
+    {
+      "source": "TechCrunch AI",
+      "category": "industry",
+      "title": "Google\u2019s new Gemini agent takes on Muse and Instinct",
+      "link": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+      "raw_summary": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.",
+      "summary": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea."
+    },
+    {
+      "source": "MIT Tech Review",
+      "category": "industry",
+      "title": "The AI clone economy",
+      "link": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
+      "raw_summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,\u00a0sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys), from his home in New Jersey. I was&#8230;",
+      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,\u00a0sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys), from his home in New Jersey. I was&#8230;"
+    },
+    {
+      "source": "MIT Tech Review",
+      "category": "industry",
+      "title": "The Download: AI clones of doctors and not-quite-breakthroughs",
+      "link": "https://www.technologyreview.com/2026/12/14/1152778/the-download-the-download-ai-doctor-clones-not-quite-breakthroughs/",
+      "raw_summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Doctors are getting paid $500 an hour to create AI clones of themselves Drug companies pay doctors billions of dollars each year for market research. But a wave of startups is&#8230;",
+      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Doctors are getting paid $500 an hour to create AI clones of themselves Drug companies pay doctors billions of dollars each year for market research. But a wave of startups is&#8230;"
+    },
+    {
+      "source": "MIT Tech Review",
+      "category": "industry",
+      "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+      "link": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+      "raw_summary": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they\u2019ll try a cheaper and faster approach: paying to interview AI clones of those doctors instead of the real thing. The startups interview doctors&#8230;",
+      "summary": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they\u2019ll try a cheaper and faster approach: paying to interview AI clones of those doctors instead of the real thing. The startups interview doctors&#8230;"
+    },
+    {
+      "source": "MIT Tech Review",
+      "category": "industry",
+      "title": "Why dim software factories are the way forward",
+      "link": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
+      "raw_summary": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn\u2019t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mindset. Then, in 1992, Lexus (Toyota\u2019s luxury brand) ran a commercial showing a ball bearing rolling&#8230;",
+      "summary": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn\u2019t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mindset. Then, in 1992, Lexus (Toyota\u2019s luxury brand) ran a commercial showing a ball bearing rolling&#8230;"
+    },
+    {
+      "source": "MIT Tech Review",
+      "category": "industry",
+      "title": "The Download: AI\u2019s IVF gamble and Nvidia\u2019s anti-smuggling plan",
+      "link": "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/",
+      "raw_summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. AI is infiltrating IVF. We don\u2019t know if it\u2019s actually helping. Artificial intelligence is rapidly infiltrating medicine\u2014and it might even be able to help people have babies.&#160; That\u2019s the hope of&#8230;",
+      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. AI is infiltrating IVF. We don\u2019t know if it\u2019s actually helping. Artificial intelligence is rapidly infiltrating medicine\u2014and it might even be able to help people have babies.&#160; That\u2019s the hope of&#8230;"
+    },
+    {
+      "source": "MIT Tech Review",
+      "category": "industry",
+      "title": "Four not-quite-breakthroughs that will shape 2027",
+      "link": "https://www.technologyreview.com/2026/12/11/1152143/2027-breakthroughs-organ-preservation-tech/",
+      "raw_summary": "Every year, our newsroom produces a list of 10 Breakthrough Technologies. It\u2019s one of our favorite projects, and one we put a lot of thought into. We hope it helps our audience know which advances are really worth your attention. This is not that list. Rest assured, the 2027 edition of 10 Breakthrough Technologies will&#8230;",
+      "summary": "Every year, our newsroom produces a list of 10 Breakthrough Technologies. It\u2019s one of our favorite projects, and one we put a lot of thought into. We hope it helps our audience know which advances are really worth your attention. This is not that list. Rest assured, the 2027 edition of 10 Breakthrough Technologies will&#8230;"
+    }
+  ]
+}
