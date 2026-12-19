@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-18",
-  "generated_at": "2026-12-18T13:37:22.209267+00:00",
-  "article_count": 24,
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T12:55:40.048427+00:00",
+  "article_count": 12,
   "briefings": {
     "industry": "",
     "research": "",
@@ -9,108 +9,44 @@
   },
   "articles": [
     {
-      "source": "ArXiv AI",
-      "category": "research",
-      "title": "A probability-anchored method for second-stage adjudication of suspected duplicate reports in pharmacovigilance: algorithm development and validation",
-      "link": "https://arxiv.org/abs/2612.27260",
-      "raw_summary": "Background: Duplicate adverse event reports may distort statistical analyses and impede human review in pharmacovigilance. Computational requirements limit assessment depth in duplicate screening, so false positives and missed duplicates remain. Objective: To evaluate whether probability-anchored, context-sensitive adjudication improves precision after duplicate screening and assess its effects on recall. Methods: vigiTwin uses structured report data, contextual database frequencies and optional large language model extraction of demographic and source-context information. Subsequent classific",
-      "summary": "Background: Duplicate adverse event reports may distort statistical analyses and impede human review in pharmacovigilance. Computational requirements limit assessment depth in duplicate screening, so false positives and missed duplicates remain. Objective: To evaluate whether probability-anchored, context-sensitive adjudication improves precision after duplicate screening and assess its effects on recall. Methods: vigiTwin uses structured report data, contextual database frequencies and optional large language model extraction of demographic and source-context information. Subsequent classific"
+      "source": "TechCrunch AI",
+      "category": "industry",
+      "title": "a16z star Martin Casado on why we shouldn\u2019t fear an AI security apocalypse",
+      "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+      "raw_summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+      "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him."
     },
     {
-      "source": "ArXiv AI",
-      "category": "research",
-      "title": "Reliable Activation Steering under Sampling",
-      "link": "https://arxiv.org/abs/2612.27282",
-      "raw_summary": "Activation steering offers a lightweight way to control the behavior of a language model without modifying its weights. Despite the probabilistic nature of language models, prior work typically derives steering interventions from static data and evaluates them on a single response per prompt. Such evaluations can conceal tail risks, as even rare failures can affect many users at deployment scale. In this work, we evaluate six steering methods and find that they are unreliable under repeated sampling, and that increasing steering strength degrades free-form answer quality without eliminating th",
-      "summary": "Activation steering offers a lightweight way to control the behavior of a language model without modifying its weights. Despite the probabilistic nature of language models, prior work typically derives steering interventions from static data and evaluates them on a single response per prompt. Such evaluations can conceal tail risks, as even rare failures can affect many users at deployment scale. In this work, we evaluate six steering methods and find that they are unreliable under repeated sampling, and that increasing steering strength degrades free-form answer quality without eliminating th"
+      "source": "TechCrunch AI",
+      "category": "industry",
+      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+      "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+      "raw_summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+      "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing."
     },
     {
-      "source": "ArXiv AI",
-      "category": "research",
-      "title": "From Assistants to Coworkers: AI Agents in the Enterprise",
-      "link": "https://arxiv.org/abs/2612.27320",
-      "raw_summary": "AI agents now read company records, use production tools, and sometimes act without case-by-case approval. This paper studies them as deployments, not as models. We define an enterprise agent as an agent that pursues partly specified goals, observes or acts on an organization's records, systems, members, or outside parties, and works under authority granted by people in the organization. The definition separates three dimensions that are often conflated under the word \"autonomy\": what the agent can do (capability), what it may commit the organization to (authority), and how much work is assign",
-      "summary": "AI agents now read company records, use production tools, and sometimes act without case-by-case approval. This paper studies them as deployments, not as models. We define an enterprise agent as an agent that pursues partly specified goals, observes or acts on an organization's records, systems, members, or outside parties, and works under authority granted by people in the organization. The definition separates three dimensions that are often conflated under the word \"autonomy\": what the agent can do (capability), what it may commit the organization to (authority), and how much work is assign"
+      "source": "TechCrunch AI",
+      "category": "industry",
+      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+      "link": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+      "raw_summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
+      "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models."
     },
     {
-      "source": "ArXiv AI",
-      "category": "research",
-      "title": "Agent Arena: Large-Scale Randomized Controlled Trials for AI Evaluation",
-      "link": "https://arxiv.org/abs/2612.27331",
-      "raw_summary": "How quickly are AI agents improving at knowledge work? How fast is competition among AI labs driving down costs? Answering these questions is challenging, in part because of the interactive and subjective nature of agentic work and the rapidly evolving landscape of AI agents. To answer them, we follow gold-standard practices in experimental science and conduct a large-scale, longitudinal randomized controlled trial of AI agents in the course of real work. We conducted the trial on Agent Arena, a platform we built that randomly assigns AI agents to users performing real tasks and tracks outcome",
-      "summary": "How quickly are AI agents improving at knowledge work? How fast is competition among AI labs driving down costs? Answering these questions is challenging, in part because of the interactive and subjective nature of agentic work and the rapidly evolving landscape of AI agents. To answer them, we follow gold-standard practices in experimental science and conduct a large-scale, longitudinal randomized controlled trial of AI agents in the course of real work. We conducted the trial on Agent Arena, a platform we built that randomly assigns AI agents to users performing real tasks and tracks outcome"
-    },
-    {
-      "source": "ArXiv AI",
-      "category": "research",
-      "title": "Experience Is Not Evidence: Toward Evidence-Governed Memory for Clinical Diagnostic Agents",
-      "link": "https://arxiv.org/abs/2612.27408",
-      "raw_summary": "Self-evolving LLM-based medical agents promise to improve as patient encounters accumulate. Memory is central to this process, allowing lessons from completed encounters to persist beyond the cases that produced them. Yet experience is not evidence, and a case-derived lesson does not earn authority to guide subsequent patients merely because it can be stored or retrieved. We therefore propose EviMem (Empirically Informed Experience Memory), a framework for moving self-evolving clinical diagnostic agents toward evidence-governed memory by separating case-level experience formation from cross-pa",
-      "summary": "Self-evolving LLM-based medical agents promise to improve as patient encounters accumulate. Memory is central to this process, allowing lessons from completed encounters to persist beyond the cases that produced them. Yet experience is not evidence, and a case-derived lesson does not earn authority to guide subsequent patients merely because it can be stored or retrieved. We therefore propose EviMem (Empirically Informed Experience Memory), a framework for moving self-evolving clinical diagnostic agents toward evidence-governed memory by separating case-level experience formation from cross-pa"
-    },
-    {
-      "source": "ArXiv AI",
-      "category": "research",
-      "title": "Adaptive Human Oversight for Targeting: A Dynamic State Variable Framework",
-      "link": "https://arxiv.org/abs/2612.27429",
-      "raw_summary": "AI-enabled targeting can shift delay from nomination to human validation and authorization. This paper models commander/target-release-authority attention as a limited resource in a time-sensitive targeting simulation motivated by systems such as Palantir's Maven Smart System. An oversight policy selects approval, guidance, escalation, deferral, or execution within delegated limits. Human-in-the-Loop (HITL), Human-on-the-Loop (HOTL), and Human-out-of-the-Loop (HOOTL) are represented as policies in one environment with explicit intent and delegated authority. Phase 1 uses 100 paired scenarios i",
-      "summary": "AI-enabled targeting can shift delay from nomination to human validation and authorization. This paper models commander/target-release-authority attention as a limited resource in a time-sensitive targeting simulation motivated by systems such as Palantir's Maven Smart System. An oversight policy selects approval, guidance, escalation, deferral, or execution within delegated limits. Human-in-the-Loop (HITL), Human-on-the-Loop (HOTL), and Human-out-of-the-Loop (HOOTL) are represented as policies in one environment with explicit intent and delegated authority. Phase 1 uses 100 paired scenarios i"
-    },
-    {
-      "source": "ArXiv ML",
-      "category": "research",
-      "title": "Monthly Rainfall Forecasting Using Dynamic Bootstrap-Weighted Ensemble of Extreme Learning Machines with Mean Generating Function and Principal Component Analysis",
-      "link": "https://arxiv.org/abs/2612.27266",
-      "raw_summary": "Monthly rainfall series are strongly nonlinear and nonstationary. We propose a Dynamic Bootstrap-Weighted Ensemble Extreme Learning Machine (DBW-ELM) for monthly rainfall forecasting. The model integrates mean generating function reconstruction, principal component analysis dimensionality reduction, dynamic bootstrap resampling and adaptive boosting: each boosting round trains a base regressor on a bootstrap subset drawn from an evolving sample-weight distribution, so persistently difficult samples receive sustained attention without dominating any individual learner. Base regressors are selec",
-      "summary": "Monthly rainfall series are strongly nonlinear and nonstationary. We propose a Dynamic Bootstrap-Weighted Ensemble Extreme Learning Machine (DBW-ELM) for monthly rainfall forecasting. The model integrates mean generating function reconstruction, principal component analysis dimensionality reduction, dynamic bootstrap resampling and adaptive boosting: each boosting round trains a base regressor on a bootstrap subset drawn from an evolving sample-weight distribution, so persistently difficult samples receive sustained attention without dominating any individual learner. Base regressors are selec"
-    },
-    {
-      "source": "ArXiv ML",
-      "category": "research",
-      "title": "Gated multi-view prototype learning with an implicit graph representation for seizure onset zone localization",
-      "link": "https://arxiv.org/abs/2612.27307",
-      "raw_summary": "Intracranial EEG recordings vary across patients and recording sites, making it difficult to identify which signal patterns support seizure onset zone localization. We present SMANet, a model that combines raw waveforms and Morlet time-frequency features to assign each recording window to four banks of eight learned prototypes. A signal-dependent gate weights the contribution of each bank. We show that these weighted affinities define a bipartite graph between windows and prototypes. The overlap between the gate weights bounds the similarity of two windows. The resulting window and channel ker",
-      "summary": "Intracranial EEG recordings vary across patients and recording sites, making it difficult to identify which signal patterns support seizure onset zone localization. We present SMANet, a model that combines raw waveforms and Morlet time-frequency features to assign each recording window to four banks of eight learned prototypes. A signal-dependent gate weights the contribution of each bank. We show that these weighted affinities define a bipartite graph between windows and prototypes. The overlap between the gate weights bounds the similarity of two windows. The resulting window and channel ker"
-    },
-    {
-      "source": "ArXiv ML",
-      "category": "research",
-      "title": "LeShell: Planning on the Gaussian Shell of LeWorldModel",
-      "link": "https://arxiv.org/abs/2612.27309",
-      "raw_summary": "LeWorldModel (LeWM) uses SIGReg to regularize visual embeddings toward a standard isotropic Gaussian, stabilizing latent dynamics. In high dimensions, embeddings concentrate on a thin Gaussian shell of radius $\\sqrt{d_z}$. Distant states are nearly orthogonal, so ambient $\\ell_2$ distances plateau near $\\sqrt{2d_z}$ and static angular distances saturate. We find that temporal progress remains recoverable from frozen embeddings even on this plateau. Building on this finding, we introduce LeShell, an offline latent planner for frozen single-step LeWM that requires no world-model retraining, rewa",
-      "summary": "LeWorldModel (LeWM) uses SIGReg to regularize visual embeddings toward a standard isotropic Gaussian, stabilizing latent dynamics. In high dimensions, embeddings concentrate on a thin Gaussian shell of radius $\\sqrt{d_z}$. Distant states are nearly orthogonal, so ambient $\\ell_2$ distances plateau near $\\sqrt{2d_z}$ and static angular distances saturate. We find that temporal progress remains recoverable from frozen embeddings even on this plateau. Building on this finding, we introduce LeShell, an offline latent planner for frozen single-step LeWM that requires no world-model retraining, rewa"
-    },
-    {
-      "source": "ArXiv ML",
-      "category": "research",
-      "title": "Miro: Predicted Covariates as an Internal Reference for Forecast Revision in Time Series World Models",
-      "link": "https://arxiv.org/abs/2612.27313",
-      "raw_summary": "Forecasting electricity prices or solar power often relies on external forecasts of future demand or weather, yet existing models treat incoming covariates as static inputs, bypassing internal covariate rollout or discarding it once an external forecast arrives. Even an accurate external forecast, however, carries opposite innovations depending on the model's prior expectation. We introduce Miro, a time series world model that brings horizon-wide state updating to future covariate space: it jointly predicts a coupled prior over future targets and covariates, updates predicted covariates via a ",
-      "summary": "Forecasting electricity prices or solar power often relies on external forecasts of future demand or weather, yet existing models treat incoming covariates as static inputs, bypassing internal covariate rollout or discarding it once an external forecast arrives. Even an accurate external forecast, however, carries opposite innovations depending on the model's prior expectation. We introduce Miro, a time series world model that brings horizon-wide state updating to future covariate space: it jointly predicts a coupled prior over future targets and covariates, updates predicted covariates via a "
-    },
-    {
-      "source": "ArXiv ML",
-      "category": "research",
-      "title": "$\\mathbf{CoreX}$-RdNN: A Unified Framework for Stable, Balanced, and Structured Shallow \\& ensemble deep Randomized Learning",
-      "link": "https://arxiv.org/abs/2612.27321",
-      "raw_summary": "RVFL networks enable efficient training by keeping the random input-to-hidden weights fixed and estimating only the output weights using standard ridge regularization. The output layer of RVFL combines the hidden features with the original inputs, which reach it through the direct link. However, extreme hidden activations in RVFL networks can influence the model's predictions, and direct links can carry redundant information from correlated inputs, which can hinder prediction. Standard ridge regularization also penalizes output weights individually, even when the corresponding features are str",
-      "summary": "RVFL networks enable efficient training by keeping the random input-to-hidden weights fixed and estimating only the output weights using standard ridge regularization. The output layer of RVFL combines the hidden features with the original inputs, which reach it through the direct link. However, extreme hidden activations in RVFL networks can influence the model's predictions, and direct links can carry redundant information from correlated inputs, which can hinder prediction. Standard ridge regularization also penalizes output weights individually, even when the corresponding features are str"
-    },
-    {
-      "source": "ArXiv ML",
-      "category": "research",
-      "title": "Concept Erasure Is a Finite-Sample Problem: The In-Sample Illusion, and Sparse Autoencoders as a Label-Efficient Prior",
-      "link": "https://arxiv.org/abs/2612.27328",
-      "raw_summary": "Concept erasure is judged by leakage: how accurately a fresh probe recovers the erased attribute. We show that how this number is computed decides what it says. Fitting the eraser on the pool that the leakage probe is trained and tested on gives leakage below chance (0.37 to 0.40 for LEACE and mean-difference projection on Pythia-70M and Qwen2.5-0.5B). Fitted on separate data, linear erasure becomes a sample-size curve: leakage after LEACE falls from 0.94 at 50 examples to 0.63 at 1508 on Bias in Bios, and a plug-in formula from pool statistics predicts the curve without training a probe. The ",
-      "summary": "Concept erasure is judged by leakage: how accurately a fresh probe recovers the erased attribute. We show that how this number is computed decides what it says. Fitting the eraser on the pool that the leakage probe is trained and tested on gives leakage below chance (0.37 to 0.40 for LEACE and mean-difference projection on Pythia-70M and Qwen2.5-0.5B). Fitted on separate data, linear erasure becomes a sample-size curve: leakage after LEACE falls from 0.94 at 50 examples to 0.63 at 1508 on Bias in Bios, and a plug-in formula from pool statistics predicts the curve without training a probe. The "
+      "source": "TechCrunch AI",
+      "category": "industry",
+      "title": "OpenAI adds live video chat to ChatGPT",
+      "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+      "raw_summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
+      "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing."
     },
     {
       "source": "TechCrunch AI",
       "category": "industry",
       "title": "Thinking Machines launches its real-time AI model in limited preview",
       "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
-      "raw_summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win --  the real-time AI model it said was coming.",
-      "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win --  the real-time AI model it said was coming."
+      "raw_summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win \u2014 the real-time AI model it said was coming.",
+      "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win \u2014 the real-time AI model it said was coming."
     },
     {
       "source": "TechCrunch AI",
@@ -119,38 +55,6 @@
       "link": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
       "raw_summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
       "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026."
-    },
-    {
-      "source": "TechCrunch AI",
-      "category": "industry",
-      "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
-      "link": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
-      "raw_summary": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
-      "summary": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit."
-    },
-    {
-      "source": "TechCrunch AI",
-      "category": "industry",
-      "title": "Mercor acknowledges customers paused projects after security incident",
-      "link": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
-      "raw_summary": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
-      "summary": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims."
-    },
-    {
-      "source": "TechCrunch AI",
-      "category": "industry",
-      "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
-      "link": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
-      "raw_summary": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
-      "summary": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk."
-    },
-    {
-      "source": "TechCrunch AI",
-      "category": "industry",
-      "title": "Lutnick says he will require tech to \u2018brick\u2019 chips and GPUs smuggled into China",
-      "link": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
-      "raw_summary": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
-      "summary": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations."
     },
     {
       "source": "MIT Tech Review",
@@ -163,7 +67,7 @@
     {
       "source": "MIT Tech Review",
       "category": "industry",
-      "title": "Why people aren\u2019t always onboard with longevity research",
+      "title": "Why people aren\u2019t always on board with longevity research",
       "link": "https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research/",
       "raw_summary": "Picture the scene: A woman becomes acutely aware of the toll that aging is taking on her body. She\u2019s losing work because of it. She wants to find a way to slow or potentially reverse some of the physical effects. Can you sympathize? These efforts are usually ill-fated in films and TV shows, as you\u2019ll&#8230;",
       "summary": "Picture the scene: A woman becomes acutely aware of the toll that aging is taking on her body. She\u2019s losing work because of it. She wants to find a way to slow or potentially reverse some of the physical effects. Can you sympathize? These efforts are usually ill-fated in films and TV shows, as you\u2019ll&#8230;"
@@ -173,8 +77,8 @@
       "category": "industry",
       "title": "The shocking methane math of the data center boom",
       "link": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
-      "raw_summary": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of engine that could substantially boost emissions of methane, a powerful greenhouse gas. Developers of large data centers that are or were set to provide computing resources to Anthropic, Google, Meta, and OpenAI plan to power&#8230;",
-      "summary": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of engine that could substantially boost emissions of methane, a powerful greenhouse gas. Developers of large data centers that are or were set to provide computing resources to Anthropic, Google, Meta, and OpenAI plan to power&#8230;"
+      "raw_summary": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of gas engine that could substantially boost emissions of methane, a powerful greenhouse gas. Developers of large data centers that are or were set to provide computing resources to Anthropic, Google, Meta, and OpenAI plan to&#8230;",
+      "summary": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of gas engine that could substantially boost emissions of methane, a powerful greenhouse gas. Developers of large data centers that are or were set to provide computing resources to Anthropic, Google, Meta, and OpenAI plan to&#8230;"
     },
     {
       "source": "MIT Tech Review",
