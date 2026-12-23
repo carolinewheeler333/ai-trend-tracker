@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-22",
-  "generated_at": "2026-12-22T14:46:31.031554+00:00",
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T14:38:03.193140+00:00",
   "article_count": 24,
   "briefings": {
     "industry": "",
@@ -11,98 +11,138 @@
     {
       "source": "ArXiv AI",
       "category": "research",
-      "title": "AI-resistance of materials science: the ch\\^ateau fort in the AI era",
-      "link": "https://arxiv.org/abs/2612.31364",
-      "raw_summary": "Artificial intelligence (AI) has achieved remarkable success across multiple academic fields, particularly in mathematics and other abstract disciplines. In experimental sciences such as materials science, however, AI has primarily accelerated screening and candidate proposal rather than resolving general fundamental problems, and its future role remains uncertain. In this work, we introduce the AI-resistance to describe problems in materials science that no known algorithm is guaranteed to solve every instance in polynomial steps, including AI. Although AI could exploit massive computing powe",
-      "summary": "Artificial intelligence (AI) has achieved remarkable success across multiple academic fields, particularly in mathematics and other abstract disciplines. In experimental sciences such as materials science, however, AI has primarily accelerated screening and candidate proposal rather than resolving general fundamental problems, and its future role remains uncertain. In this work, we introduce the AI-resistance to describe problems in materials science that no known algorithm is guaranteed to solve every instance in polynomial steps, including AI. Although AI could exploit massive computing powe"
+      "title": "Artificial Intelligence in Wargaming and the Future of Operational Planning",
+      "link": "https://arxiv.org/abs/2612.35591",
+      "raw_summary": "The automation of course of action development is well advanced. The automation of the wargame that tests those options against a thinking enemy is less discussed, and this article argues that it is the more consequential half, because of the recent advances the intelligent adversary is the one that matters most to a planner today. A language model can take in doctrine, intelligence reporting and commander's intent as plain text, then act within a wargame as an opposing force whose behaviour reflects the doctrinal character of the force it has read, with each move linked to the clause the mode",
+      "summary": "The automation of course of action development is well advanced. The automation of the wargame that tests those options against a thinking enemy is less discussed, and this article argues that it is the more consequential half, because of the recent advances the intelligent adversary is the one that matters most to a planner today. A language model can take in doctrine, intelligence reporting and commander's intent as plain text, then act within a wargame as an opposing force whose behaviour reflects the doctrinal character of the force it has read, with each move linked to the clause the mode"
     },
     {
       "source": "ArXiv AI",
       "category": "research",
-      "title": "Better Reviews, Busier Area Chairs: Why a Little Human Judgment Matters in AI-Assisted Review",
-      "link": "https://arxiv.org/abs/2612.31382",
-      "raw_summary": "Growing submission volumes have intensified interest in AI-assisted peer review, but its benefits depend on the expert effort required to turn reviews into reliable decisions. We study the downstream workload of Area Chairs (ACs), whose capacity to integrate reports and determine what requires further assessment can become a bottleneck. We develop a Bayesian framework linking AI-assisted reports to the AC's downstream workload, defined as the minimum additional assessment cost required to estimate paper quality at a fixed reliability target. We establish a paradox: AI assistance can improve bo",
-      "summary": "Growing submission volumes have intensified interest in AI-assisted peer review, but its benefits depend on the expert effort required to turn reviews into reliable decisions. We study the downstream workload of Area Chairs (ACs), whose capacity to integrate reports and determine what requires further assessment can become a bottleneck. We develop a Bayesian framework linking AI-assisted reports to the AC's downstream workload, defined as the minimum additional assessment cost required to estimate paper quality at a fixed reliability target. We establish a paradox: AI assistance can improve bo"
+      "title": "CoPack-Agents: Zero-Swap Memory Reclamation and Phase-Aware KV Scheduling for Co-Located AI Agents",
+      "link": "https://arxiv.org/abs/2612.35695",
+      "raw_summary": "Running dozens or hundreds of stateful AI agents alongside a local open-weights LLM on a single tight-RAM Linux host exposes three concrete bottlenecks in stock Linux and stock vLLM 0.35.0. First, Linux swap keeps idle microVMs alive as host processes; inside a strict 5.0 GiB cgroup v2 cap, even 32 GiB of NVMe swap hits OOM at N=905 calibrated VMs. Second, vLLM's LRU offload policy ignores agent lifecycle state. Third, vLLM's static priority queue never re-ages waiting requests, allowing continuous streams of short turns to starve long-context Turn-0 agents. We present CoPack-Agents (v0.0.1), ",
+      "summary": "Running dozens or hundreds of stateful AI agents alongside a local open-weights LLM on a single tight-RAM Linux host exposes three concrete bottlenecks in stock Linux and stock vLLM 0.35.0. First, Linux swap keeps idle microVMs alive as host processes; inside a strict 5.0 GiB cgroup v2 cap, even 32 GiB of NVMe swap hits OOM at N=905 calibrated VMs. Second, vLLM's LRU offload policy ignores agent lifecycle state. Third, vLLM's static priority queue never re-ages waiting requests, allowing continuous streams of short turns to starve long-context Turn-0 agents. We present CoPack-Agents (v0.0.1), "
     },
     {
       "source": "ArXiv AI",
       "category": "research",
-      "title": "DeskEval-Slides: A Production-Aligned, Fine-Grained Benchmark for AI Presentation Generation",
-      "link": "https://arxiv.org/abs/2612.31455",
-      "raw_summary": "Large language model (LLM) agents are increasingly used in office workflows, where generating reliable and usable artifacts is essential. Presentation generation exemplifies this challenge, yet its evaluation remains difficult. Existing benchmarks assess multiple quality dimensions, but aggregate scores can obscure capability-specific failures, while basic validity checks offer limited differentiation among stronger systems. We introduce DeskEval-Slides, a production-aligned benchmark comprising 192 full-deck generation tasks across eight application domains, balancing alignment with real-worl",
-      "summary": "Large language model (LLM) agents are increasingly used in office workflows, where generating reliable and usable artifacts is essential. Presentation generation exemplifies this challenge, yet its evaluation remains difficult. Existing benchmarks assess multiple quality dimensions, but aggregate scores can obscure capability-specific failures, while basic validity checks offer limited differentiation among stronger systems. We introduce DeskEval-Slides, a production-aligned benchmark comprising 192 full-deck generation tasks across eight application domains, balancing alignment with real-worl"
+      "title": "HERMES: A Pre-trained Foundation Model for Intraday Forecasting",
+      "link": "https://arxiv.org/abs/2612.35709",
+      "raw_summary": "Forecasts of intraday volatility and volume are central to trade execution and risk control, and one-minute bars are the most widely available data for such forecasts. At the same time, the price levels, volatility and volume of different stocks differ by orders of magnitude and their statistical properties change over time, which commonly leads to stock-specific or task-specific models. In this paper, we introduce HERMES, a Transformer encoder pre-trained on 22.5 years of one-minute bars of the 500 most traded US stocks. It uses a scale-free input window representation and a daily context tok",
+      "summary": "Forecasts of intraday volatility and volume are central to trade execution and risk control, and one-minute bars are the most widely available data for such forecasts. At the same time, the price levels, volatility and volume of different stocks differ by orders of magnitude and their statistical properties change over time, which commonly leads to stock-specific or task-specific models. In this paper, we introduce HERMES, a Transformer encoder pre-trained on 22.5 years of one-minute bars of the 500 most traded US stocks. It uses a scale-free input window representation and a daily context tok"
     },
     {
       "source": "ArXiv AI",
       "category": "research",
-      "title": "AI Harms: Taxonomy, Dataset and Real-World Map",
-      "link": "https://arxiv.org/abs/2612.31466",
-      "raw_summary": "Artificial intelligence (AI) harms are increasingly reported worldwide, yet evidence remains scattered across news reports. Existing resources largely rely on manual curation, focus on incidents rather than harms, and do not systematically map their locations. We present the first automated AI Harm Map, a public global map that geolocates reported AI harms by country of reporting, not necessarily where they occur. It is built on a harm-centered taxonomy anchored to 56 cases collected and verified by the Ethical AI Alliance and 1,162 human-annotated harm reports. Automated retrieval, keyword-ba",
-      "summary": "Artificial intelligence (AI) harms are increasingly reported worldwide, yet evidence remains scattered across news reports. Existing resources largely rely on manual curation, focus on incidents rather than harms, and do not systematically map their locations. We present the first automated AI Harm Map, a public global map that geolocates reported AI harms by country of reporting, not necessarily where they occur. It is built on a harm-centered taxonomy anchored to 56 cases collected and verified by the Ethical AI Alliance and 1,162 human-annotated harm reports. Automated retrieval, keyword-ba"
+      "title": "Three-Arm Evaluation of the CliniAtlas Agentic Harness on the Full 525-Case HealthBench Professional Benchmark",
+      "link": "https://arxiv.org/abs/2612.35713",
+      "raw_summary": "Structured clinical harnesses are a promising way to improve large language model reliability in medicine, as standalone completions frequently omit safety boundaries, accept flawed premises, or lack verifiable citations. We evaluated the nested three-arm progression of the CliniAtlas agentic harness across all 525 HealthBench Professional cases and four model backbones (DeepSeek V4.1 Flash, Gemini 3.8 Flash, Qwen4-35B-A3B, and Inkling-2-Mini). Each model ran as a standalone Base Model (Alone), with the foundational Harness Policy Layer (Rules), and within the Full CliniAtlas Harness (Pipeline",
+      "summary": "Structured clinical harnesses are a promising way to improve large language model reliability in medicine, as standalone completions frequently omit safety boundaries, accept flawed premises, or lack verifiable citations. We evaluated the nested three-arm progression of the CliniAtlas agentic harness across all 525 HealthBench Professional cases and four model backbones (DeepSeek V4.1 Flash, Gemini 3.8 Flash, Qwen4-35B-A3B, and Inkling-2-Mini). Each model ran as a standalone Base Model (Alone), with the foundational Harness Policy Layer (Rules), and within the Full CliniAtlas Harness (Pipeline"
     },
     {
       "source": "ArXiv AI",
       "category": "research",
-      "title": "Directed open-endedness: a framework for inhabitable stories",
-      "link": "https://arxiv.org/abs/2612.31511",
-      "raw_summary": "What would it take to live inside a story, free to be someone else, somewhere else, as if it were real? Every established storytelling medium rests on an understood contract with its audience, but none offers terms such as these. Authored media deliver narrative significance, yet audiences participate only as witnesses, with limited agency if any. Open-ended worlds grant real freedom, but their novelty emerges indifferently, and the experience of any particular inhabitant is likely to be mundane. Foundation models are bringing capabilities that, for the first time, lead towards experiences who",
-      "summary": "What would it take to live inside a story, free to be someone else, somewhere else, as if it were real? Every established storytelling medium rests on an understood contract with its audience, but none offers terms such as these. Authored media deliver narrative significance, yet audiences participate only as witnesses, with limited agency if any. Open-ended worlds grant real freedom, but their novelty emerges indifferently, and the experience of any particular inhabitant is likely to be mundane. Foundation models are bringing capabilities that, for the first time, lead towards experiences who"
+      "title": "FinMAS: Evaluating Indirect Prompt Injection in Financial Multi-Agent Systems",
+      "link": "https://arxiv.org/abs/2612.35728",
+      "raw_summary": "LLM agents are increasingly deployed as teams, in which some agents read untrusted external data while more privileged agents take consequential actions. We ask how this division of labor changes a system's exposure to indirect prompt injection, where an attacker hides an instruction in the data an agent reads. We introduce FinMAS, a financial multi-agent-system security benchmark: 57 realistic agent tasks across five areas of finance, each paired with injection attacks and scored by a deterministic change in environment state. Every task runs over a single agent and three multi-agent topologi",
+      "summary": "LLM agents are increasingly deployed as teams, in which some agents read untrusted external data while more privileged agents take consequential actions. We ask how this division of labor changes a system's exposure to indirect prompt injection, where an attacker hides an instruction in the data an agent reads. We introduce FinMAS, a financial multi-agent-system security benchmark: 57 realistic agent tasks across five areas of finance, each paired with injection attacks and scored by a deterministic change in environment state. Every task runs over a single agent and three multi-agent topologi"
     },
     {
       "source": "ArXiv AI",
       "category": "research",
-      "title": "Privacy-First Multi-Agent AI Powered Virtual Counselor for SBIRT: Integrating Large Avatar Models with Zero-Retention Architectures",
-      "link": "https://arxiv.org/abs/2612.31537",
-      "raw_summary": "The Screening, Brief Intervention, and Referral to Treatment (SBIRT) framework is critical for early detection of substance use problems, yet its clinical adoption is impeded by resource constraints and patient reluctance to disclose sen- sitive behaviors. While Large Language Models (LLMs) offer conversational capabilities, their clinical deployment is limited by unreliable protocol adherence and privacy concerns. We introduce a Privacy-First Multi-Agent Virtual Counselor that operationalizes SBIRT by treating LLMs as protocol-driven generators governed by an explicit state machine, rather th",
-      "summary": "The Screening, Brief Intervention, and Referral to Treatment (SBIRT) framework is critical for early detection of substance use problems, yet its clinical adoption is impeded by resource constraints and patient reluctance to disclose sen- sitive behaviors. While Large Language Models (LLMs) offer conversational capabilities, their clinical deployment is limited by unreliable protocol adherence and privacy concerns. We introduce a Privacy-First Multi-Agent Virtual Counselor that operationalizes SBIRT by treating LLMs as protocol-driven generators governed by an explicit state machine, rather th"
+      "title": "Towards a Broad View on Meaningful Data Context for Agentic AI",
+      "link": "https://arxiv.org/abs/2612.35735",
+      "raw_summary": "Large Language Models have introduced powerful capabilities for developing AI agents that are able to reason and operate autonomously. However, they also come with non-deterministic, unpredictable and hallucinatory behavior and do not have knowledge of the specific data sources or of other characteristics of the organizational setting. This study introduces a broad perspective on meaningful data-related context that grounds AI agents in the setting they operate in. The theoretical view features three levels of data context, namely 1) raw data, 2) metadata and prepped data, and 3) contextualize",
+      "summary": "Large Language Models have introduced powerful capabilities for developing AI agents that are able to reason and operate autonomously. However, they also come with non-deterministic, unpredictable and hallucinatory behavior and do not have knowledge of the specific data sources or of other characteristics of the organizational setting. This study introduces a broad perspective on meaningful data-related context that grounds AI agents in the setting they operate in. The theoretical view features three levels of data context, namely 1) raw data, 2) metadata and prepped data, and 3) contextualize"
     },
     {
       "source": "ArXiv ML",
       "category": "research",
-      "title": "Is Human Mathematics Learnable Because It Is Compressible?",
-      "link": "https://arxiv.org/abs/2612.31380",
-      "raw_summary": "Human mathematics uses definitions and lemmas to state long formal deductions concisely. We ask whether this compressibility helps neural networks learn mathematics, training about 12,000 networks, mostly small transformers, on synthetic tasks. (1) At fixed entropy, excess loss on flat controls is up to 34 times that on hierarchical corpora for small training sets. (2) In group word problems, growth degree and the number of possible answers predict sample complexity poorly; among nilpotent groups, higher nilpotency class generally requires more data in models with 0.8M to 85M parameters. (3) I",
-      "summary": "Human mathematics uses definitions and lemmas to state long formal deductions concisely. We ask whether this compressibility helps neural networks learn mathematics, training about 12,000 networks, mostly small transformers, on synthetic tasks. (1) At fixed entropy, excess loss on flat controls is up to 34 times that on hierarchical corpora for small training sets. (2) In group word problems, growth degree and the number of possible answers predict sample complexity poorly; among nilpotent groups, higher nilpotency class generally requires more data in models with 0.8M to 85M parameters. (3) I"
+      "title": "Organ-System Representation Learning for Interpretable Pre-operative Mortality Prediction",
+      "link": "https://arxiv.org/abs/2612.35532",
+      "raw_summary": "Representation learning can compress complex clinical records into a single patient embedding for downstream tasks such as mortality prediction. The problem is that the learned features have no obvious clinical meaning, making it difficult for clinicians to tell why a model predicts high or low risk for an individual patient. We extend this approach by organising pre-operative data into eight organ systems and using a shared transformer to learn a separate embedding for each system through self-supervised pretraining. We then fine-tune the model to predict in-hospital death within 30 days of t",
+      "summary": "Representation learning can compress complex clinical records into a single patient embedding for downstream tasks such as mortality prediction. The problem is that the learned features have no obvious clinical meaning, making it difficult for clinicians to tell why a model predicts high or low risk for an individual patient. We extend this approach by organising pre-operative data into eight organ systems and using a shared transformer to learn a separate embedding for each system through self-supervised pretraining. We then fine-tune the model to predict in-hospital death within 30 days of t"
     },
     {
       "source": "ArXiv ML",
       "category": "research",
-      "title": "UniTra: Learning Unified Transition Representations for Latent World Models",
-      "link": "https://arxiv.org/abs/2612.31430",
-      "raw_summary": "World models commonly learn forward dynamics by predicting future states from current states and actions. Yet the same interaction can also be formulated through inverse dynamics, which infers the action from the initial and resulting states, and backward dynamics, which infers the initial state from the action and resulting state. These formulations capture different environment dynamics underlying the same interaction, raising the question of whether they reveal a shared underlying dynamical structure. To answer this question, we propose UniTra, a transition-centric representation learning f",
-      "summary": "World models commonly learn forward dynamics by predicting future states from current states and actions. Yet the same interaction can also be formulated through inverse dynamics, which infers the action from the initial and resulting states, and backward dynamics, which infers the initial state from the action and resulting state. These formulations capture different environment dynamics underlying the same interaction, raising the question of whether they reveal a shared underlying dynamical structure. To answer this question, we propose UniTra, a transition-centric representation learning f"
+      "title": "Rethinking World Models: Turning Intermediate Results into Premises",
+      "link": "https://arxiv.org/abs/2612.35533",
+      "raw_summary": "We ask how a neural network should organize its computation, and use this question to examine the design of world models. We propose an ideal state machine that can discover and evaluate intermediate propositions or representations on its own. We then train a neural network to approximate this machine directly. With about one tenth as many parameters as LeWM (1.8M versus 18M) and just one epoch of training, our model improves mean success on the generalization sets of four visual control tasks by 16.25 percentage points. Fitting the state machine to LeWM's representations also substantially im",
+      "summary": "We ask how a neural network should organize its computation, and use this question to examine the design of world models. We propose an ideal state machine that can discover and evaluate intermediate propositions or representations on its own. We then train a neural network to approximate this machine directly. With about one tenth as many parameters as LeWM (1.8M versus 18M) and just one epoch of training, our model improves mean success on the generalization sets of four visual control tasks by 16.25 percentage points. Fitting the state machine to LeWM's representations also substantially im"
     },
     {
       "source": "ArXiv ML",
       "category": "research",
-      "title": "Optimal Consistency-Robustness Tradeoffs for the Learning-Augmented $k$-Server Problem",
-      "link": "https://arxiv.org/abs/2612.31462",
-      "raw_summary": "We study the consistency-robustness tradeoff for the $k$-server problem on arbitrary metric spaces with one predicted server index per request. Exact consistency requires the algorithm to match the offline optimum whenever the predicted moves form an optimal solution. We prove that the optimal worst-case competitive ratio under exact consistency is $2k-1$, even for randomized algorithms. For every $k\\ge 2$ and $\\epsilon>0$, allowing a factor of $1+\\epsilon$ on perfect predictions reduces the optimal worst-case ratio by $\\Theta(k\\min\\{1,k\\epsilon\\})$ for deterministic algorithms and $\\Theta(k\\m",
-      "summary": "We study the consistency-robustness tradeoff for the $k$-server problem on arbitrary metric spaces with one predicted server index per request. Exact consistency requires the algorithm to match the offline optimum whenever the predicted moves form an optimal solution. We prove that the optimal worst-case competitive ratio under exact consistency is $2k-1$, even for randomized algorithms. For every $k\\ge 2$ and $\\epsilon>0$, allowing a factor of $1+\\epsilon$ on perfect predictions reduces the optimal worst-case ratio by $\\Theta(k\\min\\{1,k\\epsilon\\})$ for deterministic algorithms and $\\Theta(k\\m"
+      "title": "TiaoQi: A Solved Game as Exact Ground Truth for Concept Discovery and Its Validators",
+      "link": "https://arxiv.org/abs/2612.35534",
+      "raw_summary": "Concept-discovery methods return features with names, and the field validates a name against the model, its activations or human labels, never against whether the concept is true. A strongly solved game supplies that ground truth: every position has an exact value, so a claimed concept can be checked against it, and so can the test that validated it. We introduce TiaoQi, a benchmark on Chinese checkers that, to our knowledge, is the first to check every concept claim about a network against exact truth, and the first to use the same truth to grade its own tests, by measuring how often they pas",
+      "summary": "Concept-discovery methods return features with names, and the field validates a name against the model, its activations or human labels, never against whether the concept is true. A strongly solved game supplies that ground truth: every position has an exact value, so a claimed concept can be checked against it, and so can the test that validated it. We introduce TiaoQi, a benchmark on Chinese checkers that, to our knowledge, is the first to check every concept claim about a network against exact truth, and the first to use the same truth to grade its own tests, by measuring how often they pas"
     },
     {
       "source": "ArXiv ML",
       "category": "research",
-      "title": "Do We Need Target Networks in Deep Q-Learning? (Comparing targetless DQN with classical DDQN)",
-      "link": "https://arxiv.org/abs/2612.31470",
-      "raw_summary": "We analyze the role of a target network in finding an optimal policy in Deep Q-Learning, an important Deep Reinforcement Learning (DeepRL) algorithm. It is generally regarded as a key component of a successful implementation. We mathematically compare the performance of the DQL with and without a target network in various learning scenarios. We do this by presenting a finite-time analysis for online DQL. We calculate the rate at which the two policies, with and without a target network, diverge. We show that the rate is governed by the average Euclidean distance between the state-actions explo",
-      "summary": "We analyze the role of a target network in finding an optimal policy in Deep Q-Learning, an important Deep Reinforcement Learning (DeepRL) algorithm. It is generally regarded as a key component of a successful implementation. We mathematically compare the performance of the DQL with and without a target network in various learning scenarios. We do this by presenting a finite-time analysis for online DQL. We calculate the rate at which the two policies, with and without a target network, diverge. We show that the rate is governed by the average Euclidean distance between the state-actions explo"
+      "title": "CSForge: Towards Autonomous Construction of Verifiable Environments for Computer Science Research Agents",
+      "link": "https://arxiv.org/abs/2612.35575",
+      "raw_summary": "LLM-based agents are increasingly being developed for end-to-end computer science research (CSR), with further progress depending on reliable environments that can be constructed at scale to support their evaluation and improvement. Existing studies provide essential resources for evaluating research agents, but converting these resources into executable tasks remains challenging, as research objectives, experimental constraints, and evaluation protocols should be made explicit. We introduce CSForge, an automated pipeline that transforms published research papers and their released artifacts i",
+      "summary": "LLM-based agents are increasingly being developed for end-to-end computer science research (CSR), with further progress depending on reliable environments that can be constructed at scale to support their evaluation and improvement. Existing studies provide essential resources for evaluating research agents, but converting these resources into executable tasks remains challenging, as research objectives, experimental constraints, and evaluation protocols should be made explicit. We introduce CSForge, an automated pipeline that transforms published research papers and their released artifacts i"
     },
     {
       "source": "ArXiv ML",
       "category": "research",
-      "title": "Settling the query complexity of diffusion model sampling",
-      "link": "https://arxiv.org/abs/2612.31494",
-      "raw_summary": "A long line of work has established that diffusion models can efficiently sample from arbitrary distributions $\\pi$ with bounded second moment, given approximate access to the scores $\\nabla \\ln \\pi_t$ along a diffusion. Prior works showed that it suffices for the number of score queries to scale linearly in the dimension $d$ of the distribution. A recent lower bound showed there exist distributions for which at least $\\widetilde \\Omega(\\sqrt{d})$ queries are necessary, leaving a quadratic gap.\n  In this work, we present a diffusion sampler that uses $\\widetilde{O}(\\sqrt{d})$ queries, closing ",
-      "summary": "A long line of work has established that diffusion models can efficiently sample from arbitrary distributions $\\pi$ with bounded second moment, given approximate access to the scores $\\nabla \\ln \\pi_t$ along a diffusion. Prior works showed that it suffices for the number of score queries to scale linearly in the dimension $d$ of the distribution. A recent lower bound showed there exist distributions for which at least $\\widetilde \\Omega(\\sqrt{d})$ queries are necessary, leaving a quadratic gap.\n  In this work, we present a diffusion sampler that uses $\\widetilde{O}(\\sqrt{d})$ queries, closing "
+      "title": "Language-model agents trained on expert analyses reconstruct coherent X-ray diffraction data",
+      "link": "https://arxiv.org/abs/2612.35577",
+      "raw_summary": "Coherent X-ray diffraction imaging techniques map strain inside crystals with nanometer spatial resolution, but analyses rely on expert-guided non-convex phase retrieval procedures, where each dataset requires careful tuning of algorithm chains and candidate solutions. Here we show that training supplies judgement to language-model agents, reaching expert results via skills, robust procedures distilled from supervised analyses. Trained at the ESRF beamline ID01, an agent reconstructs complete coherent diffraction imaging datasets, where the expert's own sequence of algorithms without per-scan ",
+      "summary": "Coherent X-ray diffraction imaging techniques map strain inside crystals with nanometer spatial resolution, but analyses rely on expert-guided non-convex phase retrieval procedures, where each dataset requires careful tuning of algorithm chains and candidate solutions. Here we show that training supplies judgement to language-model agents, reaching expert results via skills, robust procedures distilled from supervised analyses. Trained at the ESRF beamline ID01, an agent reconstructs complete coherent diffraction imaging datasets, where the expert's own sequence of algorithms without per-scan "
     },
     {
       "source": "ArXiv ML",
       "category": "research",
-      "title": "Scientifically Informed Generative AI (SIG-AI): Embedding Latent Physics in an Autoencoder for Allen-Cahn Phase Fields",
-      "link": "https://arxiv.org/abs/2612.31495",
-      "raw_summary": "Generative AI models such as flow-matching generators produce plausible outputs that transform noise into data, but when used to model physical systems they typically do not enforce physical constraints. Physics-constrained generation is particularly valuable when real experimental data can be modelled by governing equations. This work investigates where physics should be placed within a flow-matching generator. Two placements are natural: explicit, a PDE residual on the generated sample; and implicit, physics inside the network's latent space, executed alongside the simulation-free flow-match",
-      "summary": "Generative AI models such as flow-matching generators produce plausible outputs that transform noise into data, but when used to model physical systems they typically do not enforce physical constraints. Physics-constrained generation is particularly valuable when real experimental data can be modelled by governing equations. This work investigates where physics should be placed within a flow-matching generator. Two placements are natural: explicit, a PDE residual on the generated sample; and implicit, physics inside the network's latent space, executed alongside the simulation-free flow-match"
+      "title": "Online Conformal Risk Control with Regret Guarantees via Constrained Online Optimization",
+      "link": "https://arxiv.org/abs/2612.35662",
+      "raw_summary": "We study online decision-making under conformal risk constraints, where decisions must remain safe despite potentially adversarial distribution shift. Existing online conformal prediction and online conformal risk control methods provide long-run guarantees on miscoverage or a safety loss, but generally do not account for the quality of the decisions used to achieve them. We introduce an explicit objective for decision quality and characterize performance by regret on this objective, which we call decision regret. Our key perspective is to optimize decision quality while treating risk control ",
+      "summary": "We study online decision-making under conformal risk constraints, where decisions must remain safe despite potentially adversarial distribution shift. Existing online conformal prediction and online conformal risk control methods provide long-run guarantees on miscoverage or a safety loss, but generally do not account for the quality of the decisions used to achieve them. We introduce an explicit objective for decision quality and characterize performance by regret on this objective, which we call decision regret. Our key perspective is to optimize decision quality while treating risk control "
+    },
+    {
+      "source": "TechCrunch AI",
+      "category": "industry",
+      "title": "Friend\u2019s AI pendant now does errands \u2014\u00a0for a whopping $999 a month",
+      "link": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+      "raw_summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+      "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model."
+    },
+    {
+      "source": "TechCrunch AI",
+      "category": "industry",
+      "title": "AI agents are asking questions about their consciousness",
+      "link": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+      "raw_summary": "AI agents are ultimately made up of math and do not have feelings \u2014 but it sure is unsettling when they try to persuade us otherwise.",
+      "summary": "AI agents are ultimately made up of math and do not have feelings \u2014 but it sure is unsettling when they try to persuade us otherwise."
+    },
+    {
+      "source": "TechCrunch AI",
+      "category": "industry",
+      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+      "link": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+      "raw_summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
+      "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers."
+    },
+    {
+      "source": "TechCrunch AI",
+      "category": "industry",
+      "title": "Have your Muse talk to my Muse, and we\u2019ll get something on the calendar",
+      "link": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+      "raw_summary": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
+      "summary": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family."
+    },
+    {
+      "source": "TechCrunch AI",
+      "category": "industry",
+      "title": "Are we in the middle of the next crypto war?",
+      "link": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+      "raw_summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryption.",
+      "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryption."
     },
     {
       "source": "TechCrunch AI",
@@ -113,44 +153,20 @@
       "summary": "Meta\u2019s Muse faces an antitrust challenge in India just days after its debut."
     },
     {
-      "source": "TechCrunch AI",
+      "source": "MIT Tech Review",
       "category": "industry",
-      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis \u2014then cashing in on it",
-      "link": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
-      "raw_summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
-      "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making."
+      "title": "The Download: Science\u2019s existential AI crisis and the right to know",
+      "link": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/",
+      "raw_summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. How AI is creating an existential crisis in science AI has swept across science, logging discoveries and igniting worry among some researchers. Its progress anticipates a time when machines are so&#8230;",
+      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. How AI is creating an existential crisis in science AI has swept across science, logging discoveries and igniting worry among some researchers. Its progress anticipates a time when machines are so&#8230;"
     },
     {
-      "source": "TechCrunch AI",
+      "source": "MIT Tech Review",
       "category": "industry",
-      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
-      "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
-      "raw_summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
-      "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly."
-    },
-    {
-      "source": "TechCrunch AI",
-      "category": "industry",
-      "title": "Google blames \u2018editorial lapse\u2019 for deleted blog post on AI search and traffic declines",
-      "link": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
-      "raw_summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
-      "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance."
-    },
-    {
-      "source": "TechCrunch AI",
-      "category": "industry",
-      "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
-      "link": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
-      "raw_summary": "Pricing will remain the same for both models.",
-      "summary": "Pricing will remain the same for both models."
-    },
-    {
-      "source": "TechCrunch AI",
-      "category": "industry",
-      "title": "Another AI employee leaves Google over frontier pacing concerns",
-      "link": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
-      "raw_summary": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI\u2019s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.",
-      "summary": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI\u2019s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete."
+      "title": "This astrophysicist\u2019s techniques could reveal the very first stars",
+      "link": "https://www.technologyreview.com/2026/12/23/1151461/seiji-fujimoto-astrophysicist-reveal-very-first-stars/",
+      "raw_summary": "Seiji Fujimoto arrived in Copenhagen in the middle of winter in 2019, just before the outbreak of the covid-19 pandemic. With only a few hours of sunlight a day, it was an unnerving transition from his home in Japan. \u201cI was very scared,\u201d he says. \u201cI didn\u2019t know anyone.\u201d&#160; But it was here\u2014as a postdoctoral&#8230;",
+      "summary": "Seiji Fujimoto arrived in Copenhagen in the middle of winter in 2019, just before the outbreak of the covid-19 pandemic. With only a few hours of sunlight a day, it was an unnerving transition from his home in Japan. \u201cI was very scared,\u201d he says. \u201cI didn\u2019t know anyone.\u201d&#160; But it was here\u2014as a postdoctoral&#8230;"
     },
     {
       "source": "MIT Tech Review",
@@ -183,22 +199,6 @@
       "link": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
       "raw_summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,&#160;sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures\u2014unproven hypotheses\u2014on everything from shark genes to autoimmune diseases. It generated them by instructing Claude to examine available genomic data and find things that&#8230;",
       "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,&#160;sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures\u2014unproven hypotheses\u2014on everything from shark genes to autoimmune diseases. It generated them by instructing Claude to examine available genomic data and find things that&#8230;"
-    },
-    {
-      "source": "MIT Tech Review",
-      "category": "industry",
-      "title": "The Download: AI\u2019s hidden methane problem and our hunt for young innovators",
-      "link": "https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35/",
-      "raw_summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. The shocking methane math of the data center boom In the race to secure AI computing power, some of the biggest tech companies are counting on a type of engine that&#8230;",
-      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. The shocking methane math of the data center boom In the race to secure AI computing power, some of the biggest tech companies are counting on a type of engine that&#8230;"
-    },
-    {
-      "source": "MIT Tech Review",
-      "category": "industry",
-      "title": "The six worst technologies of 2026",
-      "link": "https://www.technologyreview.com/2026/12/21/1154259/the-six-worst-technologies-of-2026/",
-      "raw_summary": "Hello, and welcome to MIT Technology Review\u2019s list of the top technological mistakes, menaces, and misfires of 2026.\u00a0 The point of our annual \u201cworst\u201d list is to entertain, to inform, and, of course, to plop coal in the stockings of companies and individuals when we think they are deploying technology in ways more worrisome than&#8230;",
-      "summary": "Hello, and welcome to MIT Technology Review\u2019s list of the top technological mistakes, menaces, and misfires of 2026.\u00a0 The point of our annual \u201cworst\u201d list is to entertain, to inform, and, of course, to plop coal in the stockings of companies and individuals when we think they are deploying technology in ways more worrisome than&#8230;"
     }
   ]
 }
