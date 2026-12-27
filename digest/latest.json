@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-26",
-  "generated_at": "2026-12-26T13:56:46.536885+00:00",
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T14:12:08.576923+00:00",
   "article_count": 12,
   "briefings": {
     "industry": "",
@@ -8,6 +8,22 @@
     "overall": ""
   },
   "articles": [
+    {
+      "source": "TechCrunch AI",
+      "category": "industry",
+      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+      "raw_summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+      "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange."
+    },
+    {
+      "source": "TechCrunch AI",
+      "category": "industry",
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "raw_summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+      "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study."
+    },
     {
       "source": "TechCrunch AI",
       "category": "industry",
@@ -39,22 +55,6 @@
       "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
       "raw_summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
       "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things."
-    },
-    {
-      "source": "TechCrunch AI",
-      "category": "industry",
-      "title": "Sam Altman proposes a new federal agency, says AI safety \u2018requires the attention of the federal government\u2019",
-      "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-      "raw_summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
-      "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X."
-    },
-    {
-      "source": "TechCrunch AI",
-      "category": "industry",
-      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-      "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-      "raw_summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
-      "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab."
     },
     {
       "source": "MIT Tech Review",
