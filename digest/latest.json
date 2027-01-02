@@ -1,6 +1,6 @@
 {
-  "date": "2027-01-01",
-  "generated_at": "2027-01-01T15:33:03.961378+00:00",
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T14:15:01.403435+00:00",
   "article_count": 24,
   "briefings": {
     "industry": "",
@@ -107,6 +107,14 @@
     {
       "source": "TechCrunch AI",
       "category": "industry",
+      "title": "How to regain control of your feed if you\u2019re sticking with social media",
+      "link": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+      "raw_summary": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
+      "summary": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again."
+    },
+    {
+      "source": "TechCrunch AI",
+      "category": "industry",
       "title": "AI is coming up with math that even experts find strange",
       "link": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
       "raw_summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
@@ -143,14 +151,6 @@
       "link": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
       "raw_summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
       "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech."
-    },
-    {
-      "source": "TechCrunch AI",
-      "category": "industry",
-      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
-      "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
-      "raw_summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company\u2019s humanoid robotics business to generate more profit than its automotive business within three to four years.",
-      "summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company\u2019s humanoid robotics business to generate more profit than its automotive business within three to four years."
     },
     {
       "source": "MIT Tech Review",
